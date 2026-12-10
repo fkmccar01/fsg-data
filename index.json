@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:59:53+00:00",
+ "updated": "2026-12-10T23:15:56+00:00",
  "matches": [
   {
    "gameId": 301992598,
@@ -199,9 +199,12 @@
    "home": "Olympus FC",
    "away": "Inter BBW",
    "played": false,
-   "stage": "Next Round",
-   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
-   "competition": "Kzar's Kzup"
+   "stage": "Round 1",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=1&dh=2",
+   "season": 45,
+   "competition": "Goondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002889,
@@ -209,9 +212,12 @@
    "home": "Woké Juniors",
    "away": "Shepard United FC",
    "played": false,
-   "stage": "Next Round",
-   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
-   "competition": "Kzar's Kzup"
+   "stage": "Round 1",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=1&dh=2",
+   "season": 45,
+   "competition": "Goondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002895,
@@ -219,9 +225,12 @@
    "home": "Turntables United",
    "away": "Jersey FC",
    "played": false,
-   "stage": "Next Round",
-   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
-   "competition": "Kzar's Kzup"
+   "stage": "Round 1",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=1&dh=2",
+   "season": 45,
+   "competition": "Goondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002914,
@@ -229,9 +238,12 @@
    "home": "Sweatfield Wednesday",
    "away": "AquaDjimibia",
    "played": false,
-   "stage": "Next Round",
-   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
-   "competition": "Kzar's Kzup"
+   "stage": "Round 1",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=1&dh=2",
+   "season": 45,
+   "competition": "Goondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002933,
@@ -239,9 +251,12 @@
    "home": "Luigi Bros",
    "away": "AC Salame",
    "played": false,
-   "stage": "Next Round",
+   "stage": "Round 1",
    "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
-   "competition": "Spoondesliga"
+   "season": 45,
+   "competition": "Spoondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002945,
@@ -249,9 +264,12 @@
    "home": "Superslam CF",
    "away": "Heckley Athletic",
    "played": false,
-   "stage": "Next Round",
+   "stage": "Round 1",
    "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
-   "competition": "Spoondesliga"
+   "season": 45,
+   "competition": "Spoondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002951,
@@ -259,9 +277,12 @@
    "home": "FC Pyramid",
    "away": "El Aquado Tropicals",
    "played": false,
-   "stage": "Next Round",
+   "stage": "Round 1",
    "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
-   "competition": "Spoondesliga"
+   "season": 45,
+   "competition": "Spoondesliga",
+   "kzupEdition": null,
+   "round": 1
   },
   {
    "gameId": 324002970,
@@ -269,9 +290,12 @@
    "home": "Mount Veeder",
    "away": "Bayer Liverfillen",
    "played": false,
-   "stage": "Next Round",
+   "stage": "Round 1",
    "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
-   "competition": "Spoondesliga"
+   "season": 45,
+   "competition": "Spoondesliga",
+   "kzupEdition": null,
+   "round": 1
   }
  ]
 }
