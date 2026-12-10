@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:45:49+00:00",
+ "updated": "2026-12-10T22:59:53+00:00",
  "matches": [
   {
    "gameId": 301992598,
@@ -192,5 +192,86 @@
    "arena": "Shepard Way"
   }
  ],
- "upcoming": []
+ "upcoming": [
+  {
+   "gameId": 324002877,
+   "date": "2026-12-11 18:00",
+   "home": "Olympus FC",
+   "away": "Inter BBW",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
+   "competition": "Kzar's Kzup"
+  },
+  {
+   "gameId": 324002889,
+   "date": "2026-12-11 18:00",
+   "home": "Woké Juniors",
+   "away": "Shepard United FC",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
+   "competition": "Kzar's Kzup"
+  },
+  {
+   "gameId": 324002895,
+   "date": "2026-12-11 18:00",
+   "home": "Turntables United",
+   "away": "Jersey FC",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
+   "competition": "Kzar's Kzup"
+  },
+  {
+   "gameId": 324002914,
+   "date": "2026-12-11 18:00",
+   "home": "Sweatfield Wednesday",
+   "away": "AquaDjimibia",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=3&dh=2",
+   "competition": "Kzar's Kzup"
+  },
+  {
+   "gameId": 324002933,
+   "date": "2026-12-11 18:00",
+   "home": "Luigi Bros",
+   "away": "AC Salame",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
+   "competition": "Spoondesliga"
+  },
+  {
+   "gameId": 324002945,
+   "date": "2026-12-11 18:00",
+   "home": "Superslam CF",
+   "away": "Heckley Athletic",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
+   "competition": "Spoondesliga"
+  },
+  {
+   "gameId": 324002951,
+   "date": "2026-12-11 18:00",
+   "home": "FC Pyramid",
+   "away": "El Aquado Tropicals",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
+   "competition": "Spoondesliga"
+  },
+  {
+   "gameId": 324002970,
+   "date": "2026-12-11 18:00",
+   "home": "Mount Veeder",
+   "away": "Bayer Liverfillen",
+   "played": false,
+   "stage": "Next Round",
+   "source": "https://xperteleven.com/standings.aspx?Lid=460905&Sel=T&Lnr=2&dh=2",
+   "competition": "Spoondesliga"
+  }
+ ]
 }
